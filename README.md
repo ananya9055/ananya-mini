@@ -1,19 +1,37 @@
-Ecommerce Website:-
+﻿# Ecommerce Website
 
-Ecommerce Website using Python Django,HTML,CSS,Javascript.
+Ecommerce Website using Python Django, HTML, CSS and JavaScript.
 
-This website allows you to purchase dresses and shoes online.
+This website allows users to purchase dresses and shoes online.
 
-Used Technologies:
-Python Django,HTML,CSS,Javascript
+**Used Technologies:**
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
 
-Steps to use:
-1.Download python and IDE
-2.Clone the repository by running command 
-git clone https://github.com/Ayushparikh-code/Web-dev-mini-projects.git
-in your git bash.
-3.Run command cd Ecommerce Website
+**Steps to Use:**
 
-Screenshots:
-<img src="C:\Users\user\Pictures\Screenshots\Screenshot (261).png">
-<img src="C:\Users\user\Pictures\Screenshots\Screenshot (260).png">
+1. Download and install Python.
+2. Clone the repository:
+
+   git clone https://github.com/ananya9055/ananya-mini.git
+
+3. Navigate to the project directory:
+
+   cd ananya-mini
+
+4. Install required packages:
+
+   pip install -r requirements.txt
+
+5. Run database migrations:
+
+   python manage.py migrate
+
+6. Start the server:
+
+   python manage.py runserver
+
+7. Open http://127.0.0.1:8000/ in your browser.
